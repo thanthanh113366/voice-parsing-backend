@@ -1,0 +1,27 @@
+# Requirements for pip install
+# For conda, use: conda env create -f environment.yml
+
+# FastAPI
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+
+# Whisper (Transformers)
+transformers>=4.35.0
+peft>=0.7.0
+torch>=2.0.0
+librosa>=0.10.0
+soundfile>=0.12.0
+accelerate>=0.25.0
+
+# NLP
+spacy==3.7.2
+pyvi  # Required for Vietnamese spaCy model
+
+# Utilities
+python-dotenv==1.0.0
+requests==2.31.0  # For test scripts only
+
+# Vietnamese spaCy model (install separately):
+# pip install https://gitlab.com/trungtv/vi_spacy/-/raw/master/packages/vi_core_news_lg-3.6.0/dist/vi_core_news_lg-3.6.0.tar.gz
